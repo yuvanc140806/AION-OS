@@ -1,0 +1,21 @@
+# AION OS Module Map
+
+- boot/: bootloader
+- build/: Makefile (kernel+boot); QEMU run
+- kernel/: core OS (mem, proc, scheduler, syscalls, drivers glue)
+- drivers/: wifi/bluetooth/gpu/storage stubs; hotplug manager/notify; device DB
+- fs/: JournalFS + CLI
+- netstack/: userland TCP/IP-like stack (ARP/DHCP/DNS stubs)
+- network/: SSL/TLS, VPN, firewall, IDS, DNS CLI, netcfg
+- posix/: POSIX stubs (fork/exec, pty, signals)
+- binfmt/: ELF loader stub
+- security/: users/auth, SELinux labels, capabilities, sandbox
+- gui/: compositor, compositor advanced, Tk, SDL, accessibility, notify daemon, install wizard, syssettings
+- oi_core/: OI Core brain, socket server, dashboard
+- semanticfs/: semantic FS prototype
+- userland/: shell, app loader; apps (hello/clock/editor/calc/taskmgr); devtools (gcc/python/java/node/bash stubs)
+- cloud/: fetch, distfs
+- appstore/: manifest, loader, updater, rollback
+- tests/: system demo, master runner, run_all script
+- scripts/: build scripts (sh/ps1)
+- docs/: README, DEVELOPER_GUIDE, architecture, module map

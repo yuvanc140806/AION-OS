@@ -1,0 +1,31 @@
+{
+  "apps": [
+    {
+      "name": "calc",
+      "version": "1.0",
+      "url": "https://apps.aionos.org/downloads/calc-1.0.pkg",
+      "id": "app-calc-001",
+      "depends": [],
+      "author": "AION Dev Team",
+      "perms": "none"
+    },
+    {
+      "name": "editor",
+      "version": "2.1",
+      "url": "https://apps.aionos.org/downloads/editor-2.1.pkg",
+      "id": "app-edit-002",
+      "depends": ["coretext"],
+      "author": "Community",
+      "perms": "fs,clipboard"
+    },
+    {
+      "name": "clock",
+      "version": "1.0",
+      "url": "https://apps.aionos.org/downloads/clock-1.0.pkg",
+      "id": "app-clock-003",
+      "depends": [],
+      "author": "AION Demo",
+      "perms": "realtime"
+    }
+  ]
+}
